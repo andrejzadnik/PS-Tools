@@ -1,0 +1,2 @@
+C:\Users\a\Desktop\PS-Tools\Grid-Shortcuts\Build\Build\Core\Release\GridShortcuts.pdb
+C:\Users\a\Desktop\PS-Tools\Grid-Shortcuts\Build\Build\Core\Release\GridShortcuts.exe
